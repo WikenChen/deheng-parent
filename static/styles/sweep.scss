@@ -1,0 +1,27 @@
+$default-color: #2e353c;
+$btn-color: #3a7ff5;
+$disabled-color: #a0cfff;
+$default-bg-color: linear-gradient(170deg, #fefefc, #e9f1fc, #e5e3fb);
+.index-view {
+  width: 100vw;
+  height: 100vh;
+  // background: $default-bg-color;
+  background-image: url("@/static/images/sweep-code/bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: auto;
+}
+.tab-active {
+  &::before {
+    content: "";
+    width: 78rpx;
+    height: 10rpx;
+    display: inline-block;
+    position: absolute;
+    background: #3a7ff5;
+    bottom: -4rpx;
+    left: 50%;
+    margin-left: -39rpx;
+    border-radius: 10rpx;
+  }
+}

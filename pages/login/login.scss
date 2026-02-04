@@ -1,0 +1,174 @@
+
+.copyright {
+	text-align: center;
+	height: 120rpx;
+	line-height: 120rpx;
+	font-size: 24rpx !important;
+	color: #69768B;
+	background: #eaf3f8;
+}
+
+.login-page{
+	background: url("@/static/images/login/login-bg.png") no-repeat scroll top center #eaf3f8;
+	background-size: 100%;
+	min-height: calc(100vh - 120rpx);
+	padding-top: 364rpx;
+}
+
+.forget-bg{
+	background: url("@/static/images/login/forget-bg.png") no-repeat scroll top center #eaf3f8;
+	background-size: 100%;
+	min-height: calc(100vh - 120rpx);
+	padding-top: 304rpx;
+}
+
+.desc-title{
+	color: #fff;
+	font-size: 46rpx !important;
+	font-weight: bold;
+	position: absolute;
+	z-index: 1;
+	top: 139rpx;
+	left: 6%;
+
+	.forget-text{	//忘记密码样式
+		font-weight: 500;
+		font-size: 48rpx;
+		color: #343A43;
+	}
+
+	.forget-small{
+		font-size: 28rpx;
+		color: #99A3B5;
+		margin-top: 30rpx;
+	}
+
+	p{
+		line-height: 1;
+	}
+}
+
+.small{
+	font-size: 40rpx !important;
+	margin-bottom: 29rpx;
+}
+
+.login-bg{
+	width: 100%;
+}
+
+.login-form{
+	width: 84%;
+	margin: 0 auto;
+	background-color: #fff;
+	border-radius: 10rpx;
+	padding: 40rpx;
+	box-sizing: border-box;
+
+	.label{
+		color: #343A43;
+		font-size: 30rpx !important;
+		margin-bottom: 20rpx;
+	}
+
+	.form-item-input{
+		background: #F6F8FB;
+		border-radius: 6rpx;
+		height: 88rpx;
+		line-height: 88rpx;
+		text-indent: 32rpx;
+		margin-bottom: 44rpx;
+		
+		.uni-input-input, .input-placeholder{
+			font-size: 28rpx !important;
+		}
+	}
+
+	.form-item-input-wrap{
+		position: relative;
+
+		.app-input__icon{
+			right: 0;
+			position: absolute;
+			top: 50%;
+			width: 32rpx;
+			height: 32rpx;
+			font-size: 28rpx;
+			z-index: 10;
+			color: #9AA4B7;
+			transform: translateY(-50%);
+			padding: 20rpx;
+		}
+
+		.pwd{
+			padding: 10rpx 20rpx;
+		}
+
+		.verify-wrap{
+			width: 240rpx; 
+			height: 88rpx;
+			line-height: 88rpx;
+			border-radius: 6rpx;
+			text-align: center;
+			background: #f7f7f7;
+			padding: 0;
+		}
+
+		.verify{
+			width: calc(100% - 270rpx);
+		}
+	}
+}
+
+.agreement{
+	margin-top: 106rpx;
+	margin-bottom: 23rpx;
+	font-size: 24rpx !important;
+
+	uni-checkbox-group{
+		display: inline-block;
+	}
+	::v-deep uni-checkbox .uni-checkbox-input{
+		border-radius: 50%;
+		width: 30rpx;
+		height: 30rpx;
+
+		&::before{
+		    font-size: 30rpx;
+		}
+	}
+
+	uni-checkbox{
+		display: inline-flex;
+		vertical-align: text-top;
+	}
+	.info{
+		color: #3988FF;
+	}
+}
+
+.login-btn{
+	background: #3988FF;
+	height: 88rpx;
+	line-height: 88rpx;
+	font-size: 28rpx !important;
+	border-radius: 6rpx;
+	color: #fff;
+}
+
+.remember-wrapper{
+	margin-top: 22rpx;
+	text-align: center;
+	font-size: 28rpx !important;
+	color: #565D68;
+}
+
+/* iPad 特定样式 */
+@media only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
+	.login-page{
+		padding-top: 704rpx;
+	}
+	.forget-bg{
+		padding-top: 464rpx;
+	}
+}

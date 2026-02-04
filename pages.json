@@ -1,0 +1,370 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/forget/forget",
+			"style": {
+				"navigationBarTitleText": "忘记密码",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/student-list/student-list",
+			"style": {
+				"navigationBarTitleText": "选择学生"
+			}
+		},
+		{
+			"path": "pages/message/notification-detail",
+			"style": {
+				"navigationBarTitleText": "通知列表"
+			}
+		},
+		{
+			"path": "pages/message/index",
+			"style": {
+				"navigationBarTitleText": "通知列表"
+			}
+		},
+		{
+			"path": "pages/personal/index",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/achievement/index",
+			"style": {
+				"navigationBarTitleText": "成绩查询"
+			}
+		},
+		{
+			"path": "pages/achievement/detail",
+			"style": {
+				"navigationBarTitleText": "成绩查询详情"
+			}
+		},
+		{
+			"path": "pages/achievement/originExam",
+			"style": {
+				"navigationBarTitleText": "试卷解析"
+			}
+		},
+		{
+			"path": "pages/sweep-code/upload-face",
+			"style": {
+				"navigationBarTitleText": "人脸相片"
+			}
+		},
+		{
+			"path": "pages/change-psw/index",
+			"style": {
+				"navigationBarTitleText": "修改密码"
+			}
+		},
+		{
+			"path": "pages/parent-setting/index",
+			"style": {
+				"navigationBarTitleText": "添加家长"
+			}
+		},
+		{
+			"path": "pages/class/space",
+			"style": {
+				"navigationBarTitleText": "班级空间"
+			}
+		},
+		{
+			"path": "pages/class/create-moment",
+			"style": {
+				"navigationBarTitleText": "班级空间-发布"
+			}
+		},
+		{
+			"path": "pages/attendance/index",
+			"style": {
+				"navigationBarTitleText": "学生考勤"
+			}
+		},
+		{
+			"path": "pages/pick/history-list",
+			"style": {
+				"navigationBarTitleText": "安全接送"
+			}
+		},
+		{
+			"path": "pages/pick/history-detail",
+			"style": {
+				"navigationBarTitleText": "安全接送详情"
+			}
+		},{
+			"path": "pages/pick/parent-list",
+			"style": {
+				"navigationBarTitleText": "家属接送"
+			}
+		},
+		{
+			"path": "pages/pick/parent-form",
+			"style": {
+				"navigationBarTitleText": "添加家属"
+			}
+		},
+		{
+			"path": "pages/absence/leave-list",
+			"style": {
+				"navigationBarTitleText": "学生请假"
+			}
+		},
+		{
+			"path": "pages/absence/leave-add",
+			"style": {
+				"navigationBarTitleText": "学生请假申请"
+			}
+		},
+		{
+			"path": "pages/absence/leave-detail",
+			"style": {
+				"navigationBarTitleText": "学生请假详情"
+			}
+		},
+		{
+			"path": "pages/absence/leave-sign",
+			"style": {
+				"navigationBarTitleText": "学生请假签名"
+			}
+		},
+		{
+			"path": "pages/process/index",
+			"style": {
+				"navigationBarTitleText": "流程申请"
+			}
+		},
+		{
+			"path": "pages/process/apply",
+			"style": {
+				"navigationBarTitleText": "流程模块"
+			}
+		},
+		{
+			"path": "pages/process/view",
+			"style": {
+				"navigationBarTitleText": "流程申请详情"
+			}
+		},
+		{
+			"path": "pages/relay/index",
+			"style": {
+				"navigationBarTitleText": "接龙管理"
+			}
+		},
+		{
+			"path": "pages/relay/go-relay",
+			"style": {
+				"navigationBarTitleText": "参与接龙"
+			}
+		},
+		{
+			"path": "pages/chat/chat",
+			"style": {
+				"navigationBarTitleText": "语音留言",
+				"disableScroll": true, 
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				}
+			}
+		},
+		{
+			"path": "pages/chat-service/index",
+			"style": {
+				"navigationBarTitleText": "亲情电话"
+			}
+		},
+		{
+			"path": "pages/chat-service/service-agreement",
+			"style": {
+				"navigationBarTitleText": "亲情电话-订阅"
+			}
+		},
+		{
+			"path": "pages/homework/list",
+			"style": {
+				"navigationBarTitleText": "家庭作业"
+			}
+		},
+		{
+			"path": "pages/homework/detail",
+			"style": {
+				"navigationBarTitleText": "家庭作业详情"
+			}
+		},
+		{
+			"path": "pages/homework/form",
+			"style": {
+				"navigationBarTitleText": "提交家庭作业"
+			}
+		},
+		{
+			"path": "pages/library/index",
+			"style": {
+				"navigationBarTitleText": "智慧阅读"
+			}
+		},
+		{
+			"path": "pages/library/inspiration",
+			"style": {
+				"navigationBarTitleText": "读书心得"
+			}
+		},
+		{
+			"path": "pages/library/inspiration-detail",
+			"style": {
+				"navigationBarTitleText": "读书心得详情"
+			}
+		},
+		{
+			"path": "pages/library/inspiration-create",
+			"style": {
+				"navigationBarTitleText": "添加读书"
+			}
+		},
+		{
+			"path": "pages/timetable/timetable",
+			"style": {
+				"navigationBarTitleText": "课程表"
+			}
+		},
+		{
+			"path": "pages/growup/index",
+			"style": {
+				"navigationBarTitleText": "成长中心"
+			}
+		},
+		{
+			"path": "pages/classmethods/workbench",
+			"style": {
+				"navigationBarTitleText": "课堂表现"
+			}
+		},
+		{
+			"path": "pages/contact/contact",
+			"style": {
+				"navigationBarTitleText": "联系我们"
+			}
+		},
+		{
+			"path": "pages/privacy/privacy",
+			"style": {
+				"navigationBarTitleText": "协议"
+			}
+		},
+		{
+			"path": "pages/sports/index",
+			"style": {
+				"navigationBarTitleText": "智慧体育"
+			}
+		},
+		{
+			"path": "pages/canteen/index",
+			"style": {
+				"navigationBarTitleText": "智慧膳食"
+			}
+		},
+		{
+			"path": "pages/feature-center/phone-subscribe",
+			"style": {
+				"navigationBarTitleText": "亲情电话充值"
+			}
+		},
+		{
+			"path": "pages/feature-center/order-record",
+			"style": {
+				"navigationBarTitleText": "订单记录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/feature-center/feature-subscription",
+			"style": {
+				"navigationBarTitleText": "功能订阅",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/feature-center/order-status-subscription",
+			"style": {
+				"navigationBarTitleText": "订阅订单",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/feature-center/pay-success",
+			"style": {}
+		},
+		{
+			"path": "pages/feature-center/voice-call-instructions",
+			"style": {
+				"navigationBarTitleText": "亲情通话功能说明",
+				"navigationStyle": "custom"
+			}
+		}
+		
+	],
+	"tabBar": {
+		"color": "#9BABCC",
+		"selectedColor": "#3395FF",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/home/index",
+				"iconPath": "static/images/tab_home_n.png",
+				"selectedIconPath": "static/images/tab_home_s.png",
+				"text": "家校"
+			},
+			{
+				"pagePath": "pages/message/index",
+				"iconPath": "static/images/tab_new_n.png",
+				"selectedIconPath": "static/images/tab_new_s.png",
+				"text": "通知"
+			},
+			{
+				"pagePath": "pages/personal/index",
+				"iconPath": "static/images/tab_me_n.png",
+				"selectedIconPath": "static/images/tab_me_s.png",
+				"text": "我的"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "校讯安家校互联",
+		"backgroundTextStyle": "dark",
+		"navigationBarBackgroundColor": "#287FF9",
+		// #ifdef APP-PLUS
+		"navigationStyle": "default",
+		// #endif
+		// #ifdef H5 
+		"navigationStyle": "custom",
+		// #endif
+		"backgroundColor": "#F8F8F8",
+		"rpxCalcMaxDeviceWidth": 0,
+		"app-plus":{
+			"bounce": "none"
+		}
+	},
+	"uniIdRouter": {}
+}

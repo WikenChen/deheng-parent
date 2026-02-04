@@ -1,0 +1,173 @@
+{
+    "name" : "校讯安家长端",
+    "appid" : "__UNI__8E7C0F1",
+    "description" : "",
+    "versionName" : "1.0.0",
+    "versionCode" : 1,
+    "transformPx" : false,
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "screenOrientation" : [ "portrait-primary" ],
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : false,
+            "autoclose" : true,
+            "delay" : 1000
+        },
+        /* 模块配置 */
+        "modules" : {
+            "Webview-x5" : {},
+            "Camera" : {},
+            "VideoPlayer" : {
+                "usingComponents" : true, // 启用组件
+                "supportFullScreen" : true, // 支持全屏
+                "supportGesture" : true // 支持手势控制
+            },
+            "Record" : {}
+        },
+        /* 应用发布信息 */
+        "distribute" : {
+            "screenOrientation" : [ "portrait-primary" ],
+            /* android打包配置 */
+            "android" : {
+                "permissions" : [
+                    // 存储权限
+                    "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_MEDIA_IMAGES\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_MEDIA_VIDEO\"/>",
+                    // 相机和音频权限
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>",
+                    "<uses-permission android:name=\"android.permission.CALL_PHONE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>", // 可选，部分机型依赖
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>"
+                ],
+                "minSdkVersion" : 21,
+                "targetSdkVersion" : 30
+            },
+            /* ios打包配置 */
+            "ios" : {
+                "dSYMs" : false,
+                "idfa" : false,
+                "privacyDescription" : {
+                    "NSPhotoLibraryUsageDescription" : "该应用需要读取您的相册，以便您使用应用编辑信息时添加附件",
+                    "NSPhotoLibraryAddUsageDescription" : "该应用需要读取您的相册，以便您使用应用编辑信息时保存附件",
+                    "NSCameraUsageDescription" : "该应用需要调用您的相机，以便您使用应用编辑信息时添加附件",
+                    "NSMicrophoneUsageDescription" : "该应用需要调用您的麦克风，以便您使用应用的录音功能",
+                    "NSLocationWhenInUseUsageDescription" : "",
+                    "NSLocationAlwaysUsageDescription" : "",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription" : "",
+                    "NSCalendarsUsageDescription" : "",
+                    "NSRemindersUsageDescription" : "",
+                    "NSContactsUsageDescription" : "",
+                    "NSBluetoothPeripheralUsageDescription" : "",
+                    "NSBluetoothAlwaysUsageDescription" : "",
+                    "NSSpeechRecognitionUsageDescription" : "",
+                    "NSMotionUsageDescription" : "",
+                    "NSHealthUpdateUsageDescription" : "",
+                    "NSHealthShareUsageDescription" : "",
+                    "NSAppleMusicUsageDescription" : "",
+                    "NFCReaderUsageDescription" : "",
+                    "NSHealthClinicalHealthRecordsShareUsageDescription" : "",
+                    "NSHomeKitUsageDescription" : "",
+                    "NSSiriUsageDescription" : "",
+                    "NSFaceIDUsageDescription" : "",
+                    "NSLocalNetworkUsageDescription" : "",
+                    "NSUserTrackingUsageDescription" : ""
+                }
+            },
+            /* SDK配置 */
+            "sdkConfigs" : {
+                "push" : {
+                    "unipush" : {}
+                }
+            },
+            "splashscreen" : {
+                "useOriginalMsgbox" : true
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "static/logo/android/72.png",
+                    "xhdpi" : "static/logo/android/96.png",
+                    "xxhdpi" : "static/logo/android/144.png",
+                    "xxxhdpi" : "static/logo/android/192.png"
+                },
+                "ios" : {
+                    "appstore" : "static/logo/ios/1024.png",
+                    "iphone" : {
+                        "app@2x" : "static/logo/ios/120.png",
+                        "spotlight@2x" : "static/logo/ios/80.png",
+                        "spotlight@3x" : "static/logo/ios/120.png",
+                        "settings@2x" : "static/logo/ios/58.png",
+                        "settings@3x" : "static/logo/ios/88.png",
+                        "app@3x" : "static/logo/ios/140.png",
+                        "notification@2x" : "static/logo/ios/40.png",
+                        "notification@3x" : "static/logo/ios/60.png"
+                    },
+                    "ipad" : {
+                        "app" : "static/logo/ios/76.png",
+                        "app@2x" : "static/logo/ios/152.png",
+                        "proapp@2x" : "static/logo/ios/167.png",
+                        "spotlight" : "static/logo/ios/40.png",
+                        "spotlight@2x" : "static/logo/ios/80.png",
+                        "settings" : "static/logo/ios/29.png",
+                        "settings@2x" : "static/logo/ios/58.png",
+                        "notification" : "static/logo/ios/20.png",
+                        "notification@2x" : "static/logo/ios/40.png"
+                    }
+                }
+            }
+        }
+    },
+    "h5" : {
+        "template" : "template.html",
+        "devServer" : {
+            "port" : 8010,
+            "disableHostCheck" : true,
+            "https" : false,
+            "proxy" : {
+                "/api" : {
+                    "target" : "https://api.zlc100.com",
+                    "changeOrigin" : true,
+                    "secure" : false
+                }
+            }
+        },
+        "router" : {
+            "mode" : "history"
+        }
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "3"
+}

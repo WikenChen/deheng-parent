@@ -1,0 +1,99 @@
+﻿::v-deep body{font-family: "微软雅黑", Arial,"宋体"; font-size: 14px; line-height: 1.5em; color: #333;}
+::v-deep a{ text-decoration: none; color: #2489f6;}
+::v-deep dl, ul, ol, ul { list-style: none; padding: 0; margin: 0; }
+::v-deep .wrapper{ width: 1200px; margin: 0 auto; }
+::v-deep .ques-detail{}
+::v-deep .ques-detail ul li{margin-bottom: 20px;border: 1px solid #dadada;background: #fff;border-radius: 10px;}
+::v-deep .ques-detail ul li:last-child{ margin-bottom: 0; }
+
+::v-deep table.edittable{ border-collapse: collapse; text-align: center; margin: 2px; }
+::v-deep table.edittable th, table.edittable td{ line-height: 30px; padding: 5px; white-space: normal; word-break: break-all; border: 1px solid #000; vertical-align: middle; }
+::v-deep table.composition{ border-collapse: collapse; text-align: left; margin: 2px; width: 98%; }
+::v-deep table.composition th, table.composition td{ line-height: 30px; white-space: normal; word-break: break-all; border-width: 0px; vertical-align: middle; }
+::v-deep table.composition2{ border-collapse: collapse;width:auto }
+::v-deep table.composition2 th, table.composition2 td{text-align:left;line-height:30px; white-space:normal;word-break:break-all;border:none;border-width: 0px;vertical-align: middle; }
+::v-deep .MathJye{ border: 0 none; direction: ltr; line-height: normal; display: inline-block; float: none; font-family: 'Times New Roman','宋体'; font-size: 15px; font-style: normal; font-weight: normal; letter-spacing: 1px; line-height: normal; margin: 0; padding: 0; text-align: left; text-indent: 0; text-transform: none; white-space: nowrap; word-spacing: normal; word-wrap: normal; -webkit-text-size-adjust: none; }
+::v-deep .MathJye div, .MathJye span{ border: 0 none; margin: 0; padding: 0; line-height: normal; text-align: left; height: auto; _height: auto; white-space: normal; }
+::v-deep .MathJye table{ border-collapse: collapse; margin: 0; padding: 0; text-align: center; vertical-align: middle; line-height: normal; font-size: inherit; *font-size: 100%; _font-size: 100%; font-style: normal; font-weight: normal; border: 0; float: none; display: inline-block; *display: inline; zoom: 0; }
+::v-deep .MathJye table td{ padding: 0; font-size: inherit; line-height: normal; white-space: nowrap; border: 0 none; width: auto; _height: auto; }
+::v-deep .MathJye_mi{ font-style: italic; }
+::v-deep .flipv{-ms-transform: scaleX(-1);-moz-transform: scaleX(-1);-webkit-transform: scaleX(-1);-o-transform: scaleX(-1);transform: scaleX(-1);filter: FlipH;}
+::v-deep .fliph{-ms-transform: scaleY(-1);-moz-transform: scaleY(-1);-webkit-transform: scaleY(-1);-o-transform: scaleY(-1);transform: scaleY(-1);filter: FlipV;}
+::v-deep .mathjye-bold{font-weight:800}
+::v-deep .mathjye-del{text-decoration:line-through}
+::v-deep .mathjye-underline{border-bottom:1px solid #000;padding-bottom:2px;}
+::v-deep @-moz-document url-prefix() {.mathjye-underline{padding-bottom:0px;}}
+::v-deep .mathjye-underpline{border-bottom:2px dotted #000; padding-bottom:3px;}
+::v-deep @-moz-document url-prefix() {.mathjye-underpline {padding-bottom:1px;}}
+::v-deep .mathjye-underpoint{background: url(http://img.jyeoo.net/images/formula/point.png) no-repeat center bottom; padding-bottom:4px;}
+::v-deep .mathjye-underpoint2{border-bottom:2px dotted #000; padding-bottom:3px;}
+::v-deep @-moz-document url-prefix() {.mathjye-underpoint{padding-bottom:1px;}}
+::v-deep .mathjye-underwave{background: url(http://img.jyeoo.net/images/formula/wave.png) bottom repeat-x; padding-bottom:4px;}
+::v-deep @-moz-document url-prefix() {.mathjye-underwave {padding-bottom:1px;}}
+::v-deep .mathjye-alignleft{display:block;text-align:left;}
+::v-deep .mathjye-aligncenter{display:block;text-align:center;}
+::v-deep .mathjye-alignright{display:block;text-align:right;}
+
+
+/*试题*/
+::v-deep .artpreview fieldset { padding-top: 10px; font-size: 14px; clear: both; overflow: hidden; zoom: 1; line-height: 24px; font-family: 'Times New Roman',宋体,sans-serif; position: relative; }
+::v-deep .artpreview fieldset legend { padding: 5px 0; display: block; margin: 5px; background: #f1f1f1; color: #000; overflow: hidden; zoom: 1; }
+::v-deep .queserror { border: 1px dotted #f00; padding: 2px; }
+::v-deep fieldset.quesborder {display: block;padding: 0;line-height: 25px;letter-spacing: 1px;word-break: break-all;margin: 0;}
+::v-deep fieldset.queserror { border: 1px solid #f00; font-size: 12px; padding: 2px; margin-bottom: 1px; }
+::v-deep fieldset.quesborder td, fieldset.queserror td { line-height: 16px; }
+::v-deep fieldset.quesborder em, fieldset.queserror em { font-style: normal; font-weight: bold; position: absolute; left: 20px; }
+::v-deep fieldset.thiserror1 { border: 1px solid #f00; }
+::v-deep fieldset.thiserror1 legend { border: 4px solid #f00; }
+::v-deep fieldset.thiserror2 { border: 1px solid #ADCD3C; }
+::v-deep fieldset.thiserror2 legend { border: 4px solid #ADCD3C; }
+::v-deep fieldset.thisques { border: 1px solid blue; }
+::v-deep fieldset.thison { border: 1px solid #A9C9E2; }
+::v-deep fieldset.thison div.border { border: 1px solid #ADCD3C; background-color: #F2FDDB; }
+::v-deep fieldset, img { border: 0 none; }
+::v-deep table.thison { border: 1px solid #00F; }
+::v-deep table.thiserr { border: 1px solid #F00; }
+::v-deep fieldset.thisvip1 { border: 1px solid #00F; }
+::v-deep fieldset.thisvip1 legend { border: 4px solid #00F; }
+::v-deep fieldset.status17 { border: 1px solid #ff00ff; }
+::v-deep fieldset.status17 legend { border: 4px solid #ff00ff; }
+::v-deep .selectoption { vertical-align: middle; font-size: 14px; padding: 2px; }
+::v-deep .selectoption:hover { color: #EA8511; }
+::v-deep .selectoption label { padding: 4px; line-height: 24px; }
+::v-deep fieldset.quesbordere { border: 2px dotted #f00; }
+::v-deep .answer { border: 1px dotted #ffffff; }
+::v-deep ol.answer li, ul.answer li { padding: 1px; font-size: 14px; }
+::v-deep ol.answer li:hover { background: #f2f2f2; }
+::v-deep .collapseContainerPanel { border: 0; }
+::v-deep .collapsePanelHeader { height: 30px; font-weight: bold; padding: 6px 0 0 0; }
+::v-deep .collapseHeaderContent { float: left; padding-left: 5px; }
+::v-deep .collapseContent { margin: 0; padding: 0; border: 1px solid #ccc; border-top: 0; }
+::v-deep .pt0 { padding: 2px 0 5px 0; font-size: 14px; font-family: "黑体",sans-serif; font-weight: 700; }
+::v-deep .pt1 {overflow: hidden;zoom: 1;clear: both;line-height: 25px;font-size: 14px;padding: 20px;position: relative;word-break: break-word;}
+::v-deep fieldset.quesborder .pt1 em { position: static; }
+::v-deep .pt1 img { position: relative; }
+::v-deep .pt2 {padding: 20px;padding-top: 0;}
+::v-deep .pt3, .pt4, .pt5, .pt6, .pt7 { clear: both; zoom: 1; position: relative; padding: 0px 20px 20px 80px; }
+::v-deep .pt8 a:link, .pt8 a:visited { margin-right: 10px; padding: 2px 5px; }
+::v-deep .pt8 a:hover { background: #fc0; }
+::v-deep .pt9 { padding: 20px; border: 0 none; color: #999999; font-size: 12px; }
+::v-deep .fieldtip {height: 36px;line-height: 36px;background-color: #f4f4f4;border-top: 1px solid #dadada;padding: 0 20px;color: #666666;position: relative;font-size: 12px;border-radius: 0 0 10px 10px;}
+::v-deep .newFieldtip .pt1, .newFieldtip .pt2, .newFieldtip .pt3, .newFieldtip .pt4, .newFieldtip .pt5, .newFieldtip .pt6, .newFieldtip .pt7, .newFieldtip .pt8, .newFieldtip.pt9, .newFieldtip + .fieldtip { padding: 0; }
+::v-deep fieldset img { max-width: 100%; }
+
+::v-deep .fieldtip-left {float: left;}
+::v-deep .fieldtip-left >* {margin-right: 20px;}
+::v-deep .fieldtip-right { float: right; }
+::v-deep .fieldtip-right>* { margin-left: 20px; display: inline-block; color: #666666; }
+::v-deep .fieldtip .btn  {display: inline-block;margin-bottom: 0;font-weight: normal;text-align: center;vertical-align: middle;-ms-touch-action: manipulation;touch-action: manipulation;cursor: pointer;background-image: none;border: 1px solid transparent;-webkit-user-select: none;-moz-user-select: none;-ms-user-select: none;user-select: none;font-size: 14px;border-radius: 4px;color: #ffffff;background-color: #ff8a00;line-height: 18px;min-width: 28px;padding: 0 5px;}
+::v-deep .fieldtip .btn:hover, .fieldtip .btn:active, .fieldtip .btn:active:hover, .fieldtip .btn:hover { color: #ffffff; background-color: #faad4a; }
+
+/*填空题*/
+::v-deep div.quizPutTag { display: inline-block; *display: inline; padding: 3px 10px 1px 10px; margin: 0 3px; font-size: 14px; min-width: 1em; min-height: 16px; line-height: 18px; height: auto; border-bottom: 1px solid #0033FF; text-decoration: none; zoom: 1; color: #127176; word-break: break-all; }
+::v-deep div.quizPutTag:hover { color: #f60; }
+::v-deep div.quizPutTag img { cursor: pointer; width: 200px; margin-left: 10px; }
+::v-deep .sanwser { padding: 4px 10px; margin: 0px; border: 1px solid #ADCD3C; background-color: #F2FDDB; color: #000; display: none; }
+/*答案*/
+::v-deep .selectoption label.s, div.s { border: 1px solid #91cbed; background-color: #deeeff; display: inline-block; }
+::v-deep .selectoption label.s.sh, div.s.sh { margin: 1px; border: none; background: none; }
+::v-deep del { text-decoration: none; color: #f00; font-style: normal; font-weight: normal; }
